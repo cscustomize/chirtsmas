@@ -1,0 +1,1098 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmas Wonderland ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+--gold:#f4d58a;
+--dark:#03100c;
+--green:#073d2c;
+}
+
+body{
+background:radial-gradient(circle at top,#174632,#06150e 55%,#020605);
+color:white;
+font-family:Poppins,sans-serif;
+text-align:center;
+overflow-x:hidden;
+}
+
+#snow{
+position:fixed;
+inset:0;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:20;
+}
+
+main{position:relative;z-index:2}
+
+.lights{
+display:flex;
+justify-content:center;
+gap:25px;
+padding:22px;
+}
+
+.bulb{
+width:12px;height:12px;border-radius:50%;
+background:#ffe9a3;
+box-shadow:0 0 20px gold;
+animation:blink 1s infinite alternate;
+}
+
+.bulb:nth-child(even){
+background:#ff4c58;
+box-shadow:0 0 20px red;
+}
+
+@keyframes blink{
+to{opacity:.35;transform:scale(.7)}
+}
+
+.hero{
+min-height:90vh;
+padding:55px 20px;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+}
+
+.kicker{
+font-family:Cinzel,serif;
+letter-spacing:5px;
+font-size:12px;
+color:var(--gold);
+}
+
+h1{
+font-family:'Great Vibes',cursive;
+font-size:clamp(60px,12vw,105px);
+color:#ffe6a0;
+text-shadow:0 0 35px #c79535;
+margin:20px 0;
+}
+
+.hero p{
+max-width:600px;
+line-height:2;
+font-size:14px;
+color:#e8e5d8;
+}
+
+.tree{
+font-size:150px;
+margin:25px;
+filter:drop-shadow(0 0 25px gold);
+animation:tree 3s infinite alternate;
+}
+
+@keyframes tree{
+to{transform:scale(1.06);filter:drop-shadow(0 0 40px gold)}
+}
+
+.btn{
+background:linear-gradient(120deg,#a87923,#ffe6a1,#b68a34);
+color:#142216;
+border:1px solid #fff0b5;
+padding:14px 27px;
+border-radius:40px;
+font-family:Cinzel,serif;
+font-weight:bold;
+letter-spacing:1px;
+cursor:pointer;
+margin:15px 5px;
+transition:.3s;
+}
+
+.btn:hover{transform:scale(1.07);box-shadow:0 0 25px gold}
+
+.section{padding:75px 18px}
+
+.heading{
+font-family:'Great Vibes',cursive;
+font-size:53px;
+color:var(--gold);
+margin-bottom:20px;
+}
+
+.desc{
+font-size:14px;
+color:#d9dfd5;
+line-height:2;
+max-width:650px;
+margin:auto;
+}
+
+.card{
+max-width:680px;
+margin:35px auto;
+padding:30px 22px;
+border:1px solid #cba64f;
+background:linear-gradient(140deg,#123725,#06130d);
+border-radius:12px;
+box-shadow:0 0 35px #d5a83c18;
+}
+
+.gift{
+font-size:90px;
+cursor:pointer;
+display:inline-block;
+animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+50%{transform:translateY(-15px)}
+}
+
+.hidden{display:none!important}
+
+.letter{
+font-size:14px;
+line-height:2.2;
+color:#e8e5da;
+white-space:pre-line;
+}
+
+.letter-title{
+font-family:'Great Vibes',cursive;
+font-size:40px;
+color:var(--gold);
+margin-bottom:20px;
+}
+
+.signature{
+font-family:'Great Vibes',cursive;
+font-size:35px;
+color:var(--gold);
+margin-top:20px;
+}
+
+/* SANTA */
+
+.santa-area{
+position:relative;
+max-width:650px;
+margin:35px auto;
+padding:30px 10px;
+}
+
+.santa{
+font-size:110px;
+display:inline-block;
+animation:santaMove 3s ease-in-out infinite;
+filter:drop-shadow(0 0 20px gold);
+}
+
+@keyframes santaMove{
+0%,100%{transform:translateX(-15px) rotate(-4deg)}
+50%{transform:translateX(15px) rotate(4deg)}
+}
+
+.sleigh{
+font-size:35px;
+animation:slide 4s infinite alternate;
+}
+
+@keyframes slide{
+to{transform:translateX(35px)}
+}
+
+.santa-message{
+color:#ffe6a0;
+font-family:'Great Vibes',cursive;
+font-size:37px;
+margin:20px 0;
+}
+
+/* DREAM SECTION */
+
+textarea{
+width:100%;
+min-height:125px;
+padding:17px;
+background:#04150e;
+border:1px solid #bd9746;
+border-radius:10px;
+color:white;
+font-family:Poppins,sans-serif;
+font-size:14px;
+outline:none;
+resize:vertical;
+margin-top:20px;
+}
+
+textarea:focus{
+box-shadow:0 0 18px #d8b85b55;
+}
+
+textarea::placeholder{color:#a8ad9e}
+
+.dream-result{
+margin-top:20px;
+color:#ffe4a0;
+line-height:2;
+white-space:pre-line;
+}
+
+/* WISHING STAR */
+
+.star{
+font-size:90px;
+display:inline-block;
+color:#ffe7a2;
+animation:starGlow 2s infinite alternate;
+}
+
+@keyframes starGlow{
+to{filter:drop-shadow(0 0 30px gold);transform:rotate(15deg) scale(1.15)}
+}
+
+/* MYSTERY GIFTS */
+
+.gift-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+max-width:650px;
+margin:35px auto;
+}
+
+.gift-card{
+padding:20px 8px;
+border:1px solid #c49a43;
+background:#102b20;
+border-radius:12px;
+cursor:pointer;
+transition:.3s;
+}
+
+.gift-card:hover{transform:translateY(-10px);background:#1a4933}
+
+.gift-card span{font-size:55px;display:block;margin-bottom:10px}
+
+.gift-card p{
+font-family:Cinzel,serif;
+color:var(--gold);
+font-size:11px;
+}
+
+.message-box{
+margin:25px auto;
+max-width:600px;
+color:#ffe5a0;
+font-size:16px;
+line-height:2;
+min-height:60px;
+}
+
+/* QUESTION */
+
+input{
+width:100%;
+padding:15px;
+border-radius:8px;
+border:1px solid #bd9746;
+background:#04150e;
+color:white;
+font-family:Poppins,sans-serif;
+outline:none;
+margin-top:15px;
+}
+
+.final{
+font-family:'Great Vibes',cursive;
+font-size:clamp(45px,9vw,75px);
+color:#ffe4a0;
+margin:30px 0;
+}
+
+.heart{
+position:fixed;
+bottom:-50px;
+z-index:25;
+pointer-events:none;
+animation:heartUp 6s linear forwards;
+}
+
+@keyframes heartUp{
+to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+.music{
+position:fixed;
+right:15px;
+bottom:15px;
+z-index:30;
+width:48px;
+height:48px;
+border-radius:50%;
+border:1px solid gold;
+background:#a87a2d;
+color:white;
+font-size:20px;
+cursor:pointer;
+}
+
+footer{
+padding:35px 10px;
+color:#c6b98d;
+font-size:11px;
+letter-spacing:2px;
+}
+
+@media(max-width:500px){
+.gift-grid{gap:8px}
+.gift-card{padding:15px 4px}
+.gift-card span{font-size:40px}
+.section{padding:60px 14px}
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="snow"></canvas>
+
+<main>
+
+<div class="lights">
+<span class="bulb"></span>
+<span class="bulb"></span>
+<span class="bulb"></span>
+<span class="bulb"></span>
+<span class="bulb"></span>
+<span class="bulb"></span>
+<span class="bulb"></span>
+</div>
+
+<!-- FIRST PAGE -->
+
+<section class="hero">
+
+<div class="kicker">A MAGICAL CHRISTMAS SURPRISE</div>
+
+<h1>Merry Christmas</h1>
+
+<p>
+Tonight, the stars are shining a little brighter,
+the world is covered in magic,
+and someone very special deserves a beautiful surprise.
+<br><br>
+I made this little Christmas world just for you. ❤️
+</p>
+
+<div class="tree">🎄</div>
+
+<p style="color:#f4d58a">A little magic, a little love, endless wishes...</p>
+
+<button class="btn" onclick="scrollToSection('santaSection')">
+ENTER THE CHRISTMAS WORLD ✨
+</button>
+
+</section>
+
+<!-- SANTA CLAUS -->
+
+<section class="section" id="santaSection">
+
+<div class="heading">Santa Has Arrived!</div>
+
+<p class="desc">
+Ho! Ho! Ho! 🎅
+Someone very special is on Santa's list this year!
+</p>
+
+<div class="santa-area">
+
+<div class="sleigh">🦌 🛷</div>
+
+<div class="santa">🎅</div>
+
+<div class="santa-message">
+Ho Ho Ho! Merry Christmas!
+</div>
+
+<p class="desc">
+Dear special person, Santa has brought something
+more precious than gold...
+A collection of beautiful wishes just for you! 🎁
+</p>
+
+<button class="btn" onclick="santaWish()">
+READ SANTA'S MESSAGE 🎅
+</button>
+
+<div class="message-box" id="santaMessage"></div>
+
+</div>
+
+</section>
+
+<!-- FIRST GIFT -->
+
+<section class="section">
+
+<div class="heading">A Gift From My Heart</div>
+
+<p class="desc">
+Some gifts are bought.
+Some gifts are created.
+But the most beautiful gifts come from the heart.
+</p>
+
+<div class="card">
+
+<div class="gift" onclick="openLetter()">🎁</div>
+
+<p style="color:#e9ca7c;margin-top:15px">
+CLICK TO OPEN YOUR SECRET LOVE LETTER
+</p>
+
+</div>
+
+<div id="letterSection" class="hidden">
+
+<div class="card">
+
+<div class="letter-title">Dear My Special Person ❤️</div>
+
+<p class="letter" id="letterText"></p>
+
+<div class="signature" id="signature"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- DREAM SECTION -->
+
+<section class="section">
+
+<div class="heading">Tell Me Your Dreams ✨</div>
+
+<p class="desc">
+I don't just want to wish you a Merry Christmas.
+I want to know what's hidden inside your heart.
+<br><br>
+Tell me your biggest dreams, your little wishes,
+your goals, and everything you hope to achieve.
+<br>
+This little space is all yours. ❤️
+</p>
+
+<div class="card">
+
+<div style="font-size:65px">🌙 ⭐</div>
+
+<h2 style="color:#f3d78d;font-family:Cinzel;font-size:19px;margin-top:15px">
+YOUR DREAMS MATTER
+</h2>
+
+<textarea id="dreams" placeholder="Tell me your dreams... ❤️
+
+What is your biggest dream?
+What makes you happiest?
+Where do you want to see yourself in the future?
+What is one thing you wish could happen?"></textarea>
+
+<button class="btn" onclick="saveDreams()">
+SAVE MY DREAMS ✨
+</button>
+
+<div id="dreamResult" class="dream-result"></div>
+
+<p style="font-size:11px;color:#aeb5a7;margin-top:15px">
+Your answer stays on this page. You can copy it to share with me.
+</p>
+
+<button class="btn hidden" id="copyDream" onclick="copyDreams()">
+COPY MY DREAMS 📩
+</button>
+
+</div>
+
+</section>
+
+<!-- CHRISTMAS WISH -->
+
+<section class="section">
+
+<div class="heading">Make A Christmas Wish</div>
+
+<p class="desc">
+Close your eyes for a moment.
+Look at the stars.
+Think of something your heart truly wishes for.
+</p>
+
+<div class="card">
+
+<div class="star">⭐</div>
+
+<textarea id="wish" placeholder="Write your Christmas wish here..."></textarea>
+
+<button class="btn" onclick="makeWish()">
+SEND MY WISH TO THE STARS 🌟
+</button>
+
+<div class="message-box" id="wishResult"></div>
+
+</div>
+
+</section>
+
+<!-- THREE MYSTERY GIFTS -->
+
+<section class="section">
+
+<div class="heading">Three Little Surprises 🎁</div>
+
+<p class="desc">
+Santa has left three mystery gifts for you.
+Choose any one and discover what's inside!
+</p>
+
+<div class="gift-grid">
+
+<div class="gift-card" onclick="openMystery(0)">
+<span>🎁</span>
+<p>GIFT OF LOVE</p>
+</div>
+
+<div class="gift-card" onclick="openMystery(1)">
+<span>🎁</span>
+<p>GIFT OF HAPPINESS</p>
+</div>
+
+<div class="gift-card" onclick="openMystery(2)">
+<span>🎁</span>
+<p>GIFT OF DREAMS</p>
+</div>
+
+</div>
+
+<div class="message-box" id="mysteryMessage">
+Your surprise is waiting...
+</div>
+
+</section>
+
+<!-- SPECIAL QUESTION -->
+
+<section class="section">
+
+<div class="heading">One Question From My Heart ❤️</div>
+
+<div class="card">
+
+<p class="desc">
+If we could create one unforgettable memory together,
+what would you choose?
+</p>
+
+<div style="font-size:55px;margin:25px">💑</div>
+
+<textarea id="memory" placeholder="Tell me what beautiful memory you would love to create..."></textarea>
+
+<button class="btn" onclick="saveMemory()">
+MY ANSWER ❤️
+</button>
+
+<div id="memoryResult" class="message-box"></div>
+
+<button class="btn hidden" id="copyMemory" onclick="copyMemoryAnswer()">
+COPY MY ANSWER
+</button>
+
+</div>
+
+</section>
+
+<!-- FINAL PAGE -->
+
+<section class="section">
+
+<div class="heading">One Last Thing...</div>
+
+<p class="desc">
+Christmas is not only about gifts, decorations
+or beautiful lights.
+It is about the people who make our hearts happy.
+</p>
+
+<div class="final">You Are Special ❤️</div>
+
+<div style="font-size:75px">🎄💖✨</div>
+
+<p class="desc">
+I hope all your dreams come true.
+I hope every new day brings you happiness.
+And I hope you never forget how special you are.
+<br><br>
+</p>
+
+<button class="btn" onclick="finalSurprise()">
+A MILLION HEARTS FOR YOU 💕
+</button>
+
+<div id="finalMessage" class="hidden">
+
+<div class="final">Merry Christmas! 🎅</div>
+
+<p class="desc">
+May your life always be filled with magic,
+love, laughter and beautiful surprises.
+<br><br>
+This little Christmas world was created
+with a very special feeling, just for you. ❤️
+</p>
+
+<div style="font-size:70px;margin:25px">❤️🌹🎄</div>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+MADE WITH LOVE, MAGIC & CHRISTMAS WISHES
+<br><br>
+✨ A LITTLE WEBSITE, A BIG FEELING ✨
+</footer>
+
+<button class="music" onclick="toggleMusic()" id="musicBtn">♫</button>
+
+<script>
+
+// ======================================
+// PERSONAL DETAILS
+// ======================================
+
+const specialPerson = "My Special Person";
+const senderName = "Someone Who Cares For You";
+
+// Change these two names.
+
+const loveLetter = `Merry Christmas, ${specialPerson}! ❤️
+
+I wanted to create something different for you this Christmas.
+
+Not an ordinary gift, not just a simple message,
+but a little world filled with beautiful feelings.
+
+Sometimes, some people become special without
+even knowing how much happiness they bring.
+
+Your smile, your happiness and your dreams
+matter more than you might imagine.
+
+I wish you a life full of beautiful surprises,
+a heart full of peace, and a future full of success.
+
+Never stop dreaming.
+Never stop believing in yourself.
+Never stop being the wonderful person you are.
+
+And whenever life feels difficult,
+remember that brighter days are waiting for you.
+
+Merry Christmas! 🎄
+
+You deserve every beautiful thing in this world.`;
+
+// ======================================
+// SCROLL
+// ======================================
+
+function scrollToSection(id){
+document.getElementById(id).scrollIntoView({
+behavior:"smooth"
+});
+}
+
+// ======================================
+// SANTA MESSAGE
+// ======================================
+
+function santaWish(){
+
+document.getElementById("santaMessage").innerText =
+`🎅 Ho Ho Ho!
+
+Santa has one special message for you!
+
+May all your dreams come true.
+May happiness follow you everywhere.
+May your heart always be full of love.
+
+And remember...
+You are on someone's special Christmas list! ❤️🎄`;
+
+hearts(15);
+
+}
+
+// ======================================
+// OPEN LOVE LETTER
+// ======================================
+
+let letterOpened=false;
+
+function openLetter(){
+
+if(letterOpened)return;
+letterOpened=true;
+
+const section=document.getElementById("letterSection");
+
+section.classList.remove("hidden");
+
+document.getElementById("signature").innerText=
+"With Love, "+senderName;
+
+const text=document.getElementById("letterText");
+
+let i=0;
+
+function type(){
+
+if(i<loveLetter.length){
+
+text.textContent+=loveLetter.charAt(i);
+i++;
+
+setTimeout(type,25);
+
+}
+
+}
+
+type();
+
+section.scrollIntoView({behavior:"smooth"});
+
+hearts(30);
+
+}
+
+// ======================================
+// DREAMS
+// ======================================
+
+function saveDreams(){
+
+const dream=document.getElementById("dreams").value.trim();
+
+if(!dream){
+alert("Please tell me your dreams first ❤️");
+return;
+}
+
+document.getElementById("dreamResult").innerText=
+"✨ Your dreams are beautiful!\n\nNever stop believing in them.\nI hope every single one comes true. ❤️";
+
+document.getElementById("copyDream").classList.remove("hidden");
+
+}
+
+function copyDreams(){
+
+const dream=document.getElementById("dreams").value;
+
+copyText("My Dreams ❤️\n\n"+dream);
+
+}
+
+// ======================================
+// WISHING STAR
+// ======================================
+
+function makeWish(){
+
+const wish=document.getElementById("wish").value.trim();
+
+if(!wish){
+alert("Write a wish first! ⭐");
+return;
+}
+
+document.getElementById("wishResult").innerText=
+"✨ Your wish has been sent to the Christmas stars!\n\nMay the universe bring beautiful things into your life. ❤️";
+
+hearts(35);
+
+}
+
+// ======================================
+// MYSTERY GIFTS
+// ======================================
+
+const gifts=[
+
+"❤️ Your first gift is LOVE.\nMay you always receive the love and care you deserve.",
+
+"✨ Your second gift is HAPPINESS.\nMay your smile never fade, even on difficult days.",
+
+"🌟 Your third gift is DREAMS.\nMay you achieve everything you secretly wish for."
+
+];
+
+function openMystery(index){
+
+document.getElementById("mysteryMessage").innerText=
+gifts[index];
+
+hearts(12);
+
+}
+
+// ======================================
+// SPECIAL MEMORY QUESTION
+// ======================================
+
+function saveMemory(){
+
+const answer=document.getElementById("memory").value.trim();
+
+if(!answer){
+alert("Tell me your beautiful memory idea! ❤️");
+return;
+}
+
+document.getElementById("memoryResult").innerText=
+"That sounds beautiful! ❤️\n\nI hope we get to create wonderful memories like that.";
+
+document.getElementById("copyMemory").classList.remove("hidden");
+
+}
+
+function copyMemoryAnswer(){
+
+copyText(
+"What memory would you love to create together? ❤️\n\n"+
+document.getElementById("memory").value
+);
+
+}
+
+// ======================================
+// COPY TEXT
+// ======================================
+
+function copyText(text){
+
+if(navigator.clipboard && window.isSecureContext){
+
+navigator.clipboard.writeText(text)
+.then(()=>alert("Copied! Now you can share it ❤️"))
+.catch(()=>alert("Please select and copy your answer manually."));
+
+}else{
+
+alert("Please select and copy your answer manually.");
+
+}
+
+}
+
+// ======================================
+// FLOATING HEARTS
+// ======================================
+
+function createHeart(){
+
+const item=document.createElement("div");
+
+const symbols=["❤️","💖","💕","🌹","✨","⭐","❄"];
+
+item.className="heart";
+
+item.innerText=symbols[
+Math.floor(Math.random()*symbols.length)
+];
+
+item.style.left=Math.random()*100+"vw";
+
+item.style.fontSize=(18+Math.random()*25)+"px";
+
+item.style.animationDuration=(4+Math.random()*4)+"s";
+
+document.body.appendChild(item);
+
+setTimeout(()=>item.remove(),8500);
+
+}
+
+function hearts(count){
+
+for(let i=0;i<count;i++){
+
+setTimeout(createHeart,i*100);
+
+}
+
+}
+
+// ======================================
+// SNOWFALL
+// ======================================
+
+const canvas=document.getElementById("snow");
+const ctx=canvas.getContext("2d");
+
+let flakes=[];
+
+function resize(){
+
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+}
+
+window.addEventListener("resize",resize);
+
+resize();
+
+for(let i=0;i<120;i++){
+
+flakes.push({
+
+x:Math.random()*canvas.width,
+y:Math.random()*canvas.height,
+size:Math.random()*3+1,
+speed:Math.random()*1.5+.5
+
+});
+
+}
+
+function snowfall(){
+
+ctx.clearRect(0,0,canvas.width,canvas.height);
+
+ctx.fillStyle="rgba(255,255,255,.8)";
+
+flakes.forEach(f=>{
+
+ctx.beginPath();
+
+ctx.arc(f.x,f.y,f.size,0,Math.PI*2);
+
+ctx.fill();
+
+f.y+=f.speed;
+f.x+=Math.sin(f.y/50)*.5;
+
+if(f.y>canvas.height){
+
+f.y=-5;
+f.x=Math.random()*canvas.width;
+
+}
+
+});
+
+requestAnimationFrame(snowfall);
+
+}
+
+snowfall();
+
+// ======================================
+// CHRISTMAS BELL MUSIC
+// ======================================
+
+let audio;
+let music=false;
+let musicTimer;
+
+function toggleMusic(){
+
+const button=document.getElementById("musicBtn");
+
+if(!audio){
+
+audio=new(window.AudioContext||window.webkitAudioContext)();
+
+}
+
+if(audio.state==="suspended")audio.resume();
+
+music=!music;
+
+if(music){
+
+const notes=[523,659,784,659,587,698];
+
+let index=0;
+
+musicTimer=setInterval(()=>{
+
+if(!music)return;
+
+const oscillator=audio.createOscillator();
+const gain=audio.createGain();
+
+oscillator.type="sine";
+oscillator.frequency.value=notes[index%notes.length];
+
+gain.gain.setValueAtTime(.04,audio.currentTime);
+
+gain.gain.exponentialRampToValueAtTime(
+.001,audio.currentTime+.6
+);
+
+oscillator.connect(gain);
+gain.connect(audio.destination);
+
+oscillator.start();
+oscillator.stop(audio.currentTime+.6);
+
+index++;
+
+},600);
+
+button.innerText="♫";
+
+}else{
+
+clearInterval(musicTimer);
+button.innerText="♪";
+
+}
+
+}
+
+// ======================================
+// FINAL CELEBRATION
+// ======================================
+
+function finalSurprise(){
+
+document.getElementById("finalMessage").classList.remove("hidden");
+
+document.getElementById("finalMessage")
+.scrollIntoView({behavior:"smooth"});
+
+hearts(100);
+
+}
+
+</script>
+
+</body>
+</html>
